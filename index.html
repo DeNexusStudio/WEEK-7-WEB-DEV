@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Welcome to My Interactive Page</h1>
+    <p>CSS + JavaScript = ✨Magic✨</p>
+  </header>
+
+  <!-- Part 1: Buttons and Animated Box -->
+  <section id="animation-demo">
+    <h2>Part 1: CSS Animation</h2>
+    <button class="btn hover-animate">Hover Me</button>
+
+    <div class="animated-box" id="animatedBox">
+      Watch me move!
+    </div>
+  </section>
+
+  <!-- Part 2: JavaScript Functions -->
+  <section id="function-demo">
+    <h2>Part 2: JS Functions</h2>
+    <p>Click the button to calculate the area of a rectangle:</p>
+    <label for="width">Width:</label>
+    <input type="number" id="width" value="5">
+    <label for="height">Height:</label>
+    <input type="number" id="height" value="10">
+    <button onclick="calculateArea()">Calculate Area</button>
+    <p id="areaResult"></p>
+  </section>
+
+  <!-- Part 3: Combined Animation with JS -->
+  <section id="combined-demo">
+    <h2>Part 3: Combined JS + CSS</h2>
+    <button onclick="triggerAnimation()">Animate Box</button>
+    <button onclick="resetAnimation()">Reset</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

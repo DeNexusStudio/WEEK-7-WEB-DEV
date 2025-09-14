@@ -1,0 +1,58 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+header {
+  background: linear-gradient(90deg, #6c63ff, #42a5f5);
+  color: white;
+  padding: 20px;
+}
+
+/* Part 1: Button Hover Animation */
+.btn {
+  background-color: #6c63ff;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-size: 16px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn.hover-animate:hover {
+  background-color: #42a5f5;
+  transform: scale(1.1);
+}
+
+/* Animated Box */
+.animated-box {
+  width: 150px;
+  height: 150px;
+  background-color: #42a5f5;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: transform 1s ease;
+}
+
+/* Keyframe Animation */
+@keyframes moveBox {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(150px) rotate(45deg); }
+  100% { transform: translateX(0); }
+}
+
+.animate {
+  animation: moveBox 2s ease-in-out forwards;
+}
